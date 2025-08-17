@@ -1,0 +1,17 @@
+/* 
+breadcrumb: color: #565959; 
+link-color: #007185;
+
+*/
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.title {
+  font-weight: lighter;
+}
+
+.main-img {
+  box-shadow: 0px 2px 5px lightgray;
+}
